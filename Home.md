@@ -49,6 +49,20 @@ Home base da wiki tecnica do submodulo `ui-products`.
 
 Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de detalhe funcional, a documentacao continua nesta wiki e nao no AGENTS.md.
 
+## Documentação técnica do módulo
+
+| Página | O que documenta |
+| --- | --- |
+| [Customização recursiva de produtos](Customizacao-Recursiva-Produtos) | CustomizeScreen + NestedCustomizationModal + árvore OrderProduct (PDV/Shop) |
+
+### Módulos relacionados
+
+| Módulo | Entrada |
+| --- | --- |
+| ui-orders | https://github.com/ControleOnline/app-community/wiki/ui-orders |
+| ui-shop | https://github.com/ControleOnline/app-community/wiki/ui-shop |
+| api-platform-orders | https://github.com/ControleOnline/api-platform-orders |
+
 ## README migrado do repositorio
 
 - [README](README)
