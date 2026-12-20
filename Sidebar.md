@@ -6,3 +6,4 @@
 * [README](README)
 * **Fluxos**
   * [Customização recursiva de produtos](Customizacao-Recursiva-Produtos)
+  * [Preço automático — Mercado Livre](Preco-Automatico-Mercado-Livre)

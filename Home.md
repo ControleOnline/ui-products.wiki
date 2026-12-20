@@ -58,6 +58,7 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 | Página | O que documenta |
 | --- | --- |
 | [Customização recursiva de produtos](Customizacao-Recursiva-Produtos) | CustomizeScreen + NestedCustomizationModal + árvore OrderProduct (PDV/Shop) |
+| [Preço automático — Mercado Livre](Preco-Automatico-Mercado-Livre) | MercadoLivreAutoPricingPage: padrão da empresa + produto, queima Full, promoções, Ads (#57) |
 
 ### Módulos relacionados
 
