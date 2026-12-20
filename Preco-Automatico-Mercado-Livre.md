@@ -10,6 +10,11 @@ Tela de configuração do preço automático no Mercado Livre (ui-products#57, p
   A automação (api-platform-products#72, api-platform-integration#413) lê essas mesmas chaves.
 - **Regras puras:** `src/react/domain/mercadoLivreAutoPricing.js` (testes em `src/tests/react/domain/mercadoLivreAutoPricing.test.mjs`).
 
+## Textos e cores
+- **Textos:** todos vêm de traduções, `global.t?.t('products', 'auto_pricing', <chave>)` (137 chaves, inclusive as mensagens de validação). O texto pt-BR é semeado pela migration `Version20261220200000` do api-platform-integration (staging/produção). No dev, as linhas foram revisadas direto no tenant.
+- **Cores:** vêm do tema. O selo usa o token `mercadoLivre` e, sem ele, `warning`. As superfícies usam `surface` (sem ele, `background`); o texto sobre a cor principal usa `onPrimary`.
+- **Guarda:** um teste em `mercadoLivreAutoPricing.test.mjs` (rodado no job `domain-tests`) falha se aparecer cor hex, superfície branca ou texto em português nos arquivos da tela.
+
 ## Seções
 | Seção | Regras |
 | --- | --- |
